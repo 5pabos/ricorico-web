@@ -5,8 +5,8 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RicoRico: escanea tu ticket y descubre qué cocinar</title>
-<meta name="description" content="RicoRico lee el ticket de la compra en tu móvil, lleva el inventario de tu cocina y te propone recetas con lo que tienes. Sin cuenta obligatoria.">
+<title>RicoRico: app de recetas con lo que tienes en casa</title>
+<meta name="description" content="App Android para saber qué cocinar con lo que tienes: escanea el ticket, controla nevera y despensa, evita tirar comida y haz tu lista de la compra.">
 <meta name="theme-color" content="#FFFBE6">
 <link rel="icon" href="img/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -14,19 +14,19 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="RicoRico">
 <meta property="og:locale" content="es_ES">
-<meta property="og:title" content="RicoRico: escanea tu ticket y descubre qué cocinar">
-<meta property="og:description" content="Lee el ticket en tu móvil, lleva el inventario de tu cocina y te propone recetas con lo que tienes. Sin cuenta obligatoria.">
+<meta property="og:title" content="RicoRico: app de recetas con lo que tienes en casa">
+<meta property="og:description" content="App Android para saber qué cocinar con lo que tienes: escanea el ticket, controla nevera y despensa, evita tirar comida y haz tu lista de la compra.">
 <meta property="og:url" content="https://5pabos.github.io/ricorico-web/">
 <meta property="og:image" content="https://5pabos.github.io/ricorico-web/img/compartir.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Icono de RicoRico y la frase: escanea tu ticket y descubre qué cocinar con lo que tienes">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="RicoRico: escanea tu ticket y descubre qué cocinar">
-<meta name="twitter:description" content="Lee el ticket en tu móvil, lleva el inventario de tu cocina y te propone recetas con lo que tienes. Sin cuenta obligatoria.">
+<meta name="twitter:title" content="RicoRico: app de recetas con lo que tienes en casa">
+<meta name="twitter:description" content="App Android para saber qué cocinar con lo que tienes: escanea el ticket, controla nevera y despensa, evita tirar comida y haz tu lista de la compra.">
 <meta name="twitter:image" content="https://5pabos.github.io/ricorico-web/img/compartir.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"RicoRico","operatingSystem":"Android","applicationCategory":"LifestyleApplication","inLanguage":"es","url":"https://5pabos.github.io/ricorico-web/","image":"https://5pabos.github.io/ricorico-web/img/icono-192.png","description":"Escanea el ticket de la compra, lleva el inventario de tu cocina y descubre qué cocinar con lo que tienes."}
+{"@context":"https://schema.org","@type":"MobileApplication","name":"RicoRico","operatingSystem":"Android","applicationCategory":"LifestyleApplication","inLanguage":"es","url":"https://5pabos.github.io/ricorico-web/","image":"https://5pabos.github.io/ricorico-web/img/icono-192.png","description":"App para saber qué cocinar con lo que tienes: escáner de tickets, inventario de cocina, recetas y lista de la compra.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}
 </script>
 <link rel="stylesheet" href="css/estilo.css">
 <link rel="stylesheet" href="css/inicio.css">
@@ -50,8 +50,8 @@
   <section class="portada">
     <div class="contenedor hero">
       <div class="hero-texto">
-        <h1>Tu cocina, sin desperdicio</h1>
-        <p class="lema">Escanea tu ticket y descubre qué cocinar con lo que tienes</p>
+        <h1>Qué cocinar con lo que tienes en casa</h1>
+        <p class="lema">RicoRico lee tu ticket de la compra, lleva tu nevera y te propone recetas</p>
         <!-- Cuando la app esté publicada: cambiar este <span> por <a class="cta" href="ENLACE-DE-GOOGLE-PLAY">Descargar en Google Play</a> -->
         <span class="cta" role="note">Muy pronto en Google Play</span>
         <p class="pie-cta">Gratis con límites · Sin anuncios · Hecho en España</p>
@@ -103,7 +103,7 @@
 
   <section class="seccion" id="funciones">
     <div class="contenedor">
-      <h2>Lo que hace por ti</h2>
+      <h2>Inventario de cocina, recetas y lista de la compra</h2>
       <div class="funciones">
         <article><h3>Inventario</h3><p>Nevera, congelador y despensa con cuenta atrás de caducidad.</p></article>
         <article><h3>Recetas</h3><p>Más de 150 recetas con foto, ajustadas a las personas y a tus cantidades.</p></article>
@@ -117,7 +117,7 @@
 
   <section class="seccion fondo" id="casas">
     <div class="contenedor centro">
-      <h2>Para casas compartidas</h2>
+      <h2>Lista de la compra compartida para pisos y familias</h2>
       <p>Una cocina, varios móviles: todos ven el mismo inventario y la misma lista de la compra. Es gratis. Funciona en la misma wifi y, si lo activas, también fuera de casa, con los datos cifrados.</p>
     </div>
   </section>
@@ -136,6 +136,10 @@
   <section class="seccion fondo" id="preguntas">
     <div class="contenedor estrecho">
       <h2>Preguntas frecuentes</h2>
+      <details><summary>¿Cómo sé qué cocinar con lo que tengo?</summary><p>Apunta lo que tienes o escanea el ticket. RicoRico te enseña las recetas que puedes hacer ya y las que solo necesitan un ingrediente más.</p></details>
+      <details><summary>¿Me ayuda a no tirar comida?</summary><p>Cada producto tiene una cuenta atrás orientativa y las recetas te muestran primero cómo gastar lo que caduca pronto.</p></details>
+      <details><summary>¿Está disponible para iPhone?</summary><p>No, por ahora solo para Android.</p></details>
+      <details><summary>¿Funciona sin internet?</summary><p>Sí para el inventario, las recetas y la lista de la compra. Las funciones compartidas o en la nube necesitan conexión.</p></details>
       <details><summary>¿Es gratis?</summary><p>Sí. La app es gratis y tiene algunos límites (por ejemplo, el número de tickets que escaneas al mes). Más adelante habrá un Premium opcional para quitarlos. La casa compartida es gratis.</p></details>
       <details><summary>¿Necesito una cuenta?</summary><p>No. Puedes usar la app sin registrarte. La cuenta es opcional y sirve, por ejemplo, para la copia en la nube y los códigos de regalo. Para compartir la cocina en la misma wifi basta un código.</p></details>
       <details><summary>¿Qué hacéis con mis datos?</summary><p>Se guardan en tu móvil y no necesitas cuenta para usar la app. De cada ticket solo queda el texto: la foto se borra. Si compartes casa, los datos pasan entre vuestros móviles por la wifi, cifrados; si lo activas, también por internet, cifrados en tu móvil, así que nuestro servidor no puede leerlos. La cuenta, la copia de seguridad en la nube y compartir lo que aprendes son opcionales y están apagadas hasta que las actives. Más detalle en la <a href="privacidad.html">política de privacidad</a>.</p></details>
