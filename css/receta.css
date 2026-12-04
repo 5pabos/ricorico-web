@@ -1,0 +1,101 @@
+/* Páginas de recetas. Se carga después de estilo.css e inicio.css (de ahí salen cabecera, globo, saltito y botones). */
+.pagina-receta a:focus-visible { outline: 3px solid var(--tinta); outline-offset: 3px; }
+
+/* Portada */
+.portada-receta { background: #FFF3C4; border-radius: 0 0 36px 36px; margin-top: -4.6rem; padding: 6.4rem 0 2rem; }
+.cabecera { position: relative; z-index: 2; }
+.portada-receta h1 { font-size: clamp(2rem, 6vw, 3.4rem); max-width: 18ch; margin-inline: auto; text-wrap: balance; }
+.portada-receta .lema { font-size: clamp(1.05rem, 2.6vw, 1.3rem); max-width: 44ch; margin-bottom: 0; }
+.portada-receta .lema a { color: var(--tinta); font-weight: 700; text-underline-offset: 3px; }
+.portada-receta .hero-rico { margin: 1.1rem auto 1.2rem; }
+.portada-receta .hero-rico img { width: auto; height: 160px; }
+.accesos ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; }
+.accesos a { display: inline-flex; align-items: center; min-height: 44px; padding: .4rem 1.1rem; background: #fff; border: 2px solid var(--tinta); border-radius: 2rem; color: var(--tinta); font-weight: 600; font-size: .95rem; text-decoration: none; box-shadow: 0 3px 0 rgba(18, 48, 58, .18); }
+.accesos .g2 a { background: var(--menta); }
+.accesos .g3 a { background: #FFD6C9; }
+.accesos a:hover { text-decoration: underline; }
+
+.recetas { max-width: 960px; padding: 2rem 0 1rem; }
+
+/* Antes de empezar */
+.aviso { background: #fff; border: 1.5px solid var(--borde); border-radius: 18px; padding: 1.2rem 1.4rem; margin-bottom: 2rem; }
+.aviso h2 { font-size: 1.35rem; }
+.aviso p { margin: 0; max-width: 70ch; }
+.aviso ol { list-style: none; counter-reset: paso; margin: .8rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: .9rem; }
+.aviso li { counter-increment: paso; background: var(--crema); border-radius: 14px; padding: .9rem 1rem; }
+.aviso li::before { content: counter(paso); display: grid; place-items: center; width: 2rem; height: 2rem; margin-bottom: .5rem; border-radius: 50%; background: var(--turquesa); color: #fff; font-weight: 700; }
+.aviso li strong { display: block; }
+
+.grupo > h2 { text-align: center; font-size: clamp(1.6rem, 4vw, 2.1rem); margin: 2.5rem 0 1.2rem; }
+.grupo > h2::after { content: ""; display: block; width: 64px; height: 6px; margin: .5rem auto 0; border-radius: 6px; background: var(--terracota); }
+
+/* Tarjeta de receta */
+.receta { background: #fff; border: 1.5px solid var(--borde); border-radius: 24px; overflow: hidden; margin-bottom: 2rem; box-shadow: 0 8px 26px rgba(18, 48, 58, .09); }
+.con-foto .receta-top { display: grid; grid-template-columns: 1.15fr 1fr; align-items: stretch; }
+.foto { margin: 0; display: flex; flex-direction: column; min-width: 0; }
+.foto img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; flex: 1 0 auto; background: var(--mantequilla); }
+.foto img.vertical { object-position: 50% 72%; }
+.foto figcaption { padding: .4rem .9rem; font-size: .8rem; line-height: 1.45; color: var(--apagado); overflow-wrap: anywhere; }
+.receta-cabeza { padding: 1.4rem 1.5rem; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+.receta-cabeza h2, .receta-cabeza h3 { font-size: clamp(1.5rem, 3.4vw, 2.1rem); margin: 0 0 .7rem; }
+.tiempo { background: var(--mantequilla); border: 1.5px solid var(--tinta); border-radius: 1.4rem; padding: .3rem .9rem; margin: 0 0 .8rem; font-size: .95rem; }
+.desc { margin: 0; font-family: var(--serif); font-size: 1.15rem; color: var(--apagado); }
+.con-foto .receta-cabeza { background: var(--crema); }
+
+/* Sin foto: banda de color con un «plato» dibujado con CSS */
+.sin-foto .receta-cabeza { position: relative; overflow: hidden; isolation: isolate; min-height: 170px; padding-right: clamp(1.5rem, 20vw, 220px); background: var(--menta); }
+.sin-foto .receta-cabeza::after { content: ""; position: absolute; z-index: -1; right: -45px; top: 50%; width: 190px; height: 190px; transform: translateY(-50%); border-radius: 50%; background: var(--crema); box-shadow: inset 0 0 0 22px #fff, inset 0 0 0 25px var(--borde), 0 0 0 16px rgba(255, 255, 255, .4); }
+.sin-foto .desc { color: var(--tinta); }
+.sin-foto .tiempo { background: #fff; }
+#revuelto-champinones .receta-cabeza, #tortitas .receta-cabeza, #pan-rallado .receta-cabeza { background: var(--mantequilla); }
+#garbanzos-espinacas .receta-cabeza { background: #FFD6C9; }
+.breve .receta-cabeza { min-height: 120px; }
+.breve .receta-cabeza h2 { margin: 0; }
+.breve > p { margin: 0; padding: 1.2rem 1.5rem 1.4rem; max-width: 70ch; }
+
+/* Ingredientes y pasos */
+.receta-cuerpo { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 1.5rem; padding: 1.4rem 1.5rem 1rem; }
+.receta-cuerpo h3, .receta-cuerpo h4 { font-family: var(--serif); font-size: 1.2rem; margin: 0 0 .6rem; }
+.receta-cuerpo ul, .receta-cuerpo ol { list-style: none; margin: 0; padding: 0; }
+.ingredientes { background: var(--crema); border-radius: 16px; padding: 1rem 1.1rem; align-self: start; }
+.ingredientes li { position: relative; padding: .38rem 0 .38rem 1.4rem; border-top: 1px dashed var(--borde); }
+.ingredientes li:first-child { border-top: 0; }
+.ingredientes li::before { content: ""; position: absolute; left: 0; top: .82rem; width: .6rem; height: .6rem; border-radius: 50%; background: var(--turquesa); }
+.elaboracion { padding-top: 1rem; }
+.elaboracion ol { counter-reset: paso; }
+.elaboracion li { counter-increment: paso; position: relative; padding: .15rem 0 0 2.7rem; min-height: 2rem; margin-bottom: .9rem; }
+.elaboracion li::before { content: counter(paso); position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--terracota); color: #fff; font-weight: 700; }
+.alergenos { margin: 0; padding: .75rem 1.5rem; border-top: 1.5px solid var(--borde); font-size: .9rem; color: var(--apagado); }
+
+/* Final: la app y más ideas */
+.invita { padding: 2.5rem 0; text-align: center; }
+.invita img { width: auto; height: 130px; }
+.invita h2 { font-size: clamp(1.5rem, 4vw, 2rem); margin-top: .8rem; }
+.conoce a { display: inline-block; padding: .6rem .25rem; color: var(--tinta); font-weight: 600; }
+.mas { padding: 2rem 0 0; text-align: center; }
+.mas h3 { font-size: 1.5rem; }
+.ideas { list-style: none; margin: 1rem 0 1.5rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: .9rem; }
+.ideas li { display: grid; }
+.ideas a { display: flex; align-items: center; justify-content: space-between; gap: .75rem; min-height: 84px; padding: 1rem 1.2rem; border-radius: 18px; border: 2px solid var(--tinta); background: var(--mantequilla); color: var(--tinta); font: 600 1.1rem/1.3 var(--serif); text-align: left; text-decoration: none; }
+.ideas li:nth-child(2) a { background: var(--menta); }
+.ideas li:nth-child(3) a { background: #FFD6C9; }
+.ideas a::after { content: "→" / ""; }
+.ideas a:hover { text-decoration: underline; }
+.mas > p { color: var(--apagado); }
+
+@media (max-width: 700px) {
+  .portada-receta { border-radius: 0 0 26px 26px; }
+  .portada-receta .hero-texto { text-align: center; }
+  .con-foto .receta-top, .receta-cuerpo { grid-template-columns: minmax(0, 1fr); }
+  .receta-cuerpo { gap: .4rem; padding: 1.1rem 1.1rem .4rem; }
+  .receta-cabeza, .breve > p { padding-left: 1.1rem; }
+  .receta-cabeza { padding-top: 1.1rem; padding-bottom: 1.1rem; }
+  .alergenos { padding-inline: 1.1rem; }
+  .sin-foto .receta-cabeza { padding-right: 72px; }
+  .sin-foto .receta-cabeza::after { right: -125px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .accesos a, .ideas a { transition: transform .15s ease; }
+  .accesos a:hover, .ideas a:hover { transform: translateY(-3px); }
+}
